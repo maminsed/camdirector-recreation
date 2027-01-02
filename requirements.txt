@@ -1,3 +1,4 @@
 pi4 @ git+https://github.com/yyfz/Pi4.git
 numpy
 Pillow
+open3d
